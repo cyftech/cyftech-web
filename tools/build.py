@@ -1,6 +1,6 @@
-import hashlib, json, math, os, re, runpy, sys
+import hashlib, html as html_lib, json, math, os, re, runpy, sys
 OUT = sys.argv[1]
-VER = '20261101a'  # bump on every deploy so browsers fetch fresh css/js
+VER = '20261203g'  # bump on every deploy so browsers fetch fresh css/js
 SHOW_CD = False  # CD shelf (referanslar-cd.html) is parked: the page still builds, but nothing links to it
 
 TEL = '0543 791 10 61'
@@ -8,6 +8,10 @@ TEL_HREF = 'tel:+905437911061'
 MAIL = 'info@cyftech.com.tr'
 WA = 'https://wa.me/905437911061'
 MAPS = 'https://maps.app.goo.gl/161gqpBeCkMonnv89'
+MAPS_IST = 'https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul'
+MAP_EMBED_MANISA = 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6234.998530286844!2d27.426501!3d38.614394!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b99d0c71cffc89%3A0x4cbce09a63a2e25b!2zQ1lGIFRlY2ggeWF6xLFsxLFt!5e0!3m2!1str!2str!4v1760401938035!5m2!1str!2str'
+MAP_EMBED_IST = 'https://maps.google.com/maps?q=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23,+Kartal,+%C4%B0stanbul&z=17&output=embed'
+MAP_EMBED = MAP_EMBED_IST
 SITE = 'https://cyftech.com.tr'
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # fonts are self-hosted (assets/css/fonts.css, made from Google Fonts once); inlined so no extra render-blocking request
@@ -101,7 +105,7 @@ OWN_PROJECTS = [
 ]
 
 POSTS = [
-    dict(date='31 Ekim 2026', title='Kurumsal Web Sitesi Yaptırmadan Önce Bilmeniz Gereken 7 Şey', img='assets/img/blog/01.jpeg',
+    dict(date='2 Aralık 2026', title='Kurumsal Web Sitesi Yaptırmadan Önce Bilmeniz Gereken 7 Şey', img='assets/img/blog/01.jpeg',
          href='kurumsal-web-sitesi-rehberi.html', kat='Web Tasarım', sure='6 dk',
          ozet='Amaçtan mobil uyuma, hızdan SEO’ya ve yayın sonrası bakıma: yeni bir web sitesine yatırım yapmadan önce sormanız gereken soruları ve sık yapılan hataları derledik.'),
     dict(date='24 Ağustos 2025', title="CYF Tech ÜLKE TV'de", img='assets/img/blog/ulketv.webp', href='blog-inside.html', kat='Haber', sure='2 dk',
@@ -116,6 +120,29 @@ POST_ORDER = ['web-sitesi-fiyatlari', 'seo-nedir', 'e-ticaret-sitesi-kurma-rehbe
               'kvkk-uyumlu-web-sitesi', 'native-mi-cross-platform-mu', 'ozel-yazilim-gelistirme', 'google-ads-mi-seo-mu',
               'donusum-odakli-web-tasarim', 'teknik-seo-kontrol-listesi', 'alan-adi-ve-hosting-secimi', 'web-sitesi-guvenligi',
               'landing-page-rehberi', 'masaustu-mu-web-uygulamasi-mi', 'apartman-yonetim-yazilimi', 'restoran-adisyon-sistemi']
+# staggered publish dates (newest first, matching POST_ORDER); override with date= in the post file if needed
+POST_DATES = {
+    'web-sitesi-fiyatlari': '28 Kasım 2026',
+    'seo-nedir': '22 Kasım 2026',
+    'e-ticaret-sitesi-kurma-rehberi': '17 Kasım 2026',
+    'mobil-uygulama-gelistirme-maliyeti': '11 Kasım 2026',
+    'wordpress-mi-ozel-yazilim-mi': '5 Kasım 2026',
+    'yerel-seo-google-isletme-profili': '29 Ekim 2026',
+    'kobiler-icin-yapay-zeka': '23 Ekim 2026',
+    'site-hizi-core-web-vitals': '16 Ekim 2026',
+    'kvkk-uyumlu-web-sitesi': '9 Ekim 2026',
+    'native-mi-cross-platform-mu': '2 Ekim 2026',
+    'ozel-yazilim-gelistirme': '25 Eylül 2026',
+    'google-ads-mi-seo-mu': '18 Eylül 2026',
+    'donusum-odakli-web-tasarim': '11 Eylül 2026',
+    'teknik-seo-kontrol-listesi': '4 Eylül 2026',
+    'alan-adi-ve-hosting-secimi': '27 Ağustos 2026',
+    'web-sitesi-guvenligi': '20 Ağustos 2026',
+    'landing-page-rehberi': '12 Ağustos 2026',
+    'masaustu-mu-web-uygulamasi-mi': '5 Ağustos 2026',
+    'apartman-yonetim-yazilimi': '28 Temmuz 2026',
+    'restoran-adisyon-sistemi': '18 Temmuz 2026',
+}
 
 
 def load_posts():
@@ -123,8 +150,10 @@ def load_posts():
     out = []
     for slug in [s for s in POST_ORDER if s in found] + sorted(found - set(POST_ORDER)):
         P = runpy.run_path(os.path.join(POST_DIR, slug + '.py'))['POST']
-        P.setdefault('date', '31 Ekim 2026')
-        P.update(href=slug + '.html', img=f'assets/img/blog/{slug}.svg', data=True)
+        P.setdefault('date', POST_DATES.get(slug, '28 Kasım 2026'))
+        webp, svg = f'assets/img/blog/{slug}.webp', f'assets/img/blog/{slug}.svg'
+        img = webp if os.path.isfile(os.path.join(_ROOT, webp)) else svg
+        P.update(href=slug + '.html', img=img, data=True)
         out.append(P)
     return out
 
@@ -260,7 +289,7 @@ def header(active, overlay=False, progress=False, fname='index.html'):
     mserv = ''.join(f'<a href="{h}"{cur(active, h)}>{icon(SERVICE_ICON[h])}{t}</a>' for h, t, _ in SERVICES)
     is_serv = active in [s[0] for s in SERVICES]
     return f'''<header class="site-head{' overlay' if overlay else ''}">
-  <a class="logo" href="index.html" aria-label="cyftech ana sayfa" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+  <a class="logo" href="index.html" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
   <nav class="nav" aria-label="Ana menü">
     <div class="nav-dd{' is-current' if is_serv else ''}">
       <button type="button" aria-haspopup="true">Hizmetler {I_CHEV}</button>
@@ -300,7 +329,7 @@ def footer():
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="index.html" aria-label="cyftech ana sayfa" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+        <a class="logo" href="index.html" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
         <p>Dijitalin güvenilir noktası. Web tasarım, yazılım geliştirme ve dijital çözümler.</p>
       </div>
       <div>
@@ -313,7 +342,7 @@ def footer():
       </div>
       <div>
         <h2>İLETİŞİM</h2>
-        <ul><li><a href="{TEL_HREF}">{icon('phone', 16)}{TEL}</a></li><li><a href="mailto:{MAIL}">{icon('mail', 16)}{MAIL}</a></li><li><a href="{WA}" target="_blank" rel="noopener">{icon('whatsapp', 16)}WhatsApp</a></li><li><a href="{MAPS}" target="_blank" rel="noopener">{icon('pin', 16)}Şehzadeler / Manisa</a></li></ul>
+        <ul><li><a href="{TEL_HREF}">{icon('phone', 16)}{TEL}</a></li><li><a href="mailto:{MAIL}">{icon('mail', 16)}{MAIL}</a></li><li><a href="{WA}" target="_blank" rel="noopener">{icon('whatsapp', 16)}WhatsApp</a></li><li><a href="{MAPS_IST}" target="_blank" rel="noopener">{icon('pin', 16)}Kartal / İstanbul</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
@@ -579,9 +608,9 @@ ORG_LD = {'@context': 'https://schema.org', '@type': 'Organization', '@id': f'{S
 SITE_LD = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'CYF Tech', 'url': f'{SITE}/index.html', 'inLanguage': 'tr', 'publisher': {'@id': f'{SITE}/#org'}}
 BIZ_LD = {'@context': 'https://schema.org', '@type': 'ProfessionalService', 'name': 'CYF Tech', 'url': f'{SITE}/index.html',
           'image': f'{SITE}/{OG_DEFAULT}', 'logo': f'{SITE}/assets/img/logo/ico.png', 'email': MAIL, 'telephone': '+90 543 791 10 61',
-          'address': {'@type': 'PostalAddress', 'streetAddress': 'Yarhasanlar Mh. 2300 Sk. No:3 Daire:1', 'addressLocality': 'Şehzadeler',
-                      'addressRegion': 'Manisa', 'addressCountry': 'TR'},
-          'areaServed': 'TR', 'hasMap': MAPS}
+          'address': {'@type': 'PostalAddress', 'streetAddress': 'Hürriyet Mh. Sevda Sk. No:23 Kat:4 Daire:8', 'addressLocality': 'Kartal',
+                      'addressRegion': 'İstanbul', 'addressCountry': 'TR'},
+          'areaServed': 'TR', 'hasMap': MAPS_IST}
 
 
 def ld(*items):
@@ -848,9 +877,6 @@ def about():
 
 
 # ------------------------------------------------------------------ contact
-MAP_EMBED = 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6234.998530286844!2d27.426501!3d38.614394!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b99d0c71cffc89%3A0x4cbce09a63a2e25b!2zQ1lGIFRlY2ggeWF6xLFsxLFt!5e0!3m2!1str!2str!4v1760401938035!5m2!1str!2str'
-
-
 def contact():
     # hero: three direct channels · brief form styled as an editor window, with the process beside it · full-width map
     channels = ''.join(f'''<a class="ct-ch reveal" href="{href}"{ext} style="--c:{c}"><div class="ct-ch-ic">{icon(ic, 22)}</div><div class="ct-ch-tx"><b>{t}</b><span>{v}</span></div>{icon('arrow', 18, 'ic-dir ct-ch-go')}</a>'''
@@ -864,6 +890,17 @@ def contact():
         ('Mesajınızı inceliyoruz', 'İhtiyacınızı ve hedeflerinizi anlamak için talebinizi dikkatle okuyoruz.'),
         ('Sizinle görüşüyoruz', 'Kısa bir görüşmeyle kapsamı ve beklentileri birlikte netleştiriyoruz.'),
         ('Teklifimizi iletiyoruz', 'Kapsamı, takvimi ve fiyatı içeren size özel teklifimizi hazırlıyoruz.')]))
+    offices = [
+        dict(id='istanbul', title='İstanbul', sub='Merkez · Kartal', label='Merkez ofis · İstanbul',
+             coords='40.9050, 29.1880', embed=MAP_EMBED_IST, maps=MAPS_IST,
+             addr='Hürriyet Mh. Sevda Sk.<br>No:23 Kat:4 Daire:8<br><span>Kartal / İstanbul</span>'),
+        dict(id='manisa', title='Manisa', sub='Şube · Şehzadeler', label='Şube · Manisa',
+             coords='38.6144, 27.4265', embed=MAP_EMBED_MANISA, maps=MAPS,
+             addr='Yarhasanlar Mh. 2300 Sk.<br>No:3 Daire:1<br><span>Şehzadeler / Manisa</span>'),
+    ]
+    office_btns = ''.join(
+        f'''<li><button type="button" class="ct-office{' is-active' if o['id'] == 'istanbul' else ''}" data-office="{o['id']}" data-embed="{html_lib.escape(o['embed'], quote=True)}" data-maps="{html_lib.escape(o['maps'], quote=True)}" data-coords="{o['coords']}" data-label="{html_lib.escape(o['label'], quote=True)}" data-addr="{html_lib.escape(o['addr'], quote=True)}" aria-selected="{'true' if o['id'] == 'istanbul' else 'false'}">{icon('building', 18)}<span><b>{o['title']}</b><span>{o['sub']}</span></span></button></li>'''
+        for o in offices)
     body = f'''{page_hero('İLETİŞİM', '// CYF TECH · İLETİŞİM', 'Projenizi birlikte <span class="accent">hayata geçirelim.</span>', 'Aklınızdaki projeyi anlatın, size özel teklifimizi hazırlayalım. Telefon, e-posta veya WhatsApp üzerinden de bize hemen ulaşabilirsiniz.', '', f'<div class="ct-chs">{channels}</div>')}
 
 <section class="section-tight ct-brief-sec" style="padding-top:0">
@@ -872,7 +909,10 @@ def contact():
       <div class="eyebrow">// NASIL İLERLİYORUZ</div>
       <h2 class="h2">Mesajınızdan teklife üç adım.</h2>
       <ol class="steps">{steps}</ol>
-      <div class="ct-mini">{icon('pin', 18)}<div><b>Yarhasanlar Mh. 2300 Sk. No:3 Daire:1</b><span>Şehzadeler / Manisa</span></div></div>
+      <div class="ct-minis">
+        <div class="ct-mini">{icon('pin', 18)}<div><b>Hürriyet Mh. Sevda Sk. No:23 Kat:4 Daire:8</b><span>Kartal / İstanbul</span></div></div>
+        <div class="ct-mini">{icon('pin', 18)}<div><b>Yarhasanlar Mh. 2300 Sk. No:3 Daire:1</b><span>Şehzadeler / Manisa</span></div></div>
+      </div>
     </aside>
 
     <div class="ct-editor reveal">
@@ -901,17 +941,14 @@ def contact():
 </section>
 
 <section class="ct-loc">
-  <div class="ct-map"><iframe title="CYF Tech ofis konumu" src="{MAP_EMBED}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><button class="map-shield" type="button" aria-label="Haritayı etkinleştir"><div class="map-hint">{icon('hand', 16)}Haritayı kullanmak için tıklayın</div></button></div>
+  <div class="ct-map"><iframe id="ct-map" title="CYF Tech ofis konumu" src="{MAP_EMBED_IST}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><button class="map-shield" type="button" aria-label="Haritayı etkinleştir"><div class="map-hint">{icon('hand', 16)}Haritayı kullanmak için tıklayın</div></button></div>
   <div class="wrap">
     <div class="ct-card reveal">
-      <div class="ct-pin"><span class="ct-ping" aria-hidden="true"></span><b>CYF Tech</b><small>Merkez ofis</small></div>
-      <div class="ct-addr">Yarhasanlar Mh. 2300 Sk.<br>No:3 Daire:1<br><span>Şehzadeler / Manisa</span></div>
-      <ul class="ct-offices">
-        <li>{icon('building', 18)}<div><b>Manisa</b><span>Merkez</span></div></li>
-        <li>{icon('building', 18)}<div><b>İstanbul</b><span>Kartal</span></div></li>
-      </ul>
-      <div class="ct-actions"><a class="btn btn-primary btn-sm" href="{MAPS}" target="_blank" rel="noopener">Yol tarifi al</a><a class="btn btn-sm" href="{TEL_HREF}">Arayın</a></div>
-      <span class="ct-tag" aria-hidden="true">38.6144, 27.4265</span>
+      <div class="ct-pin"><span class="ct-ping" aria-hidden="true"></span><b>CYF Tech</b><small id="ct-label">Merkez ofis · İstanbul</small></div>
+      <div class="ct-addr" id="ct-addr">Hürriyet Mh. Sevda Sk.<br>No:23 Kat:4 Daire:8<br><span>Kartal / İstanbul</span></div>
+      <ul class="ct-offices" role="tablist" aria-label="Ofis seçimi">{office_btns}</ul>
+      <div class="ct-actions"><a class="btn btn-primary btn-sm" id="ct-directions" href="{MAPS_IST}" target="_blank" rel="noopener">Yol tarifi al</a><a class="btn btn-sm" href="{TEL_HREF}">Arayın</a></div>
+      <span class="ct-tag" id="ct-coords" aria-hidden="true">40.9050, 29.1880</span>
     </div>
   </div>
 </section>
@@ -927,9 +964,45 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
   lines.push(f.name.value + ' <' + f.mail.value + '>');
   window.location.href = 'mailto:{MAIL}?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\\n'));
 }});
+(function () {{
+  var map = document.getElementById('ct-map');
+  var addr = document.getElementById('ct-addr');
+  var label = document.getElementById('ct-label');
+  var coords = document.getElementById('ct-coords');
+  var dir = document.getElementById('ct-directions');
+  var shield = document.querySelector('.ct-map .map-shield');
+  var list = document.querySelector('.ct-offices');
+  if (!list || !map) return;
+  var select = function (btn) {{
+    if (!btn || btn.classList.contains('is-active')) return;
+    list.querySelectorAll('.ct-office').forEach(function (b) {{ b.classList.remove('is-active'); b.setAttribute('aria-selected', 'false'); }});
+    btn.classList.add('is-active');
+    btn.setAttribute('aria-selected', 'true');
+    map.src = btn.getAttribute('data-embed');
+    addr.innerHTML = btn.getAttribute('data-addr');
+    label.textContent = btn.getAttribute('data-label');
+    coords.textContent = btn.getAttribute('data-coords');
+    dir.href = btn.getAttribute('data-maps');
+    if (shield) shield.classList.remove('off');
+  }};
+  // pointerdown: tek basışta geç (özel imleç / harita kalkanı click'i yutmasın)
+  list.addEventListener('pointerdown', function (e) {{
+    var btn = e.target.closest('.ct-office');
+    if (!btn || !list.contains(btn)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    select(btn);
+  }});
+  list.addEventListener('click', function (e) {{
+    var btn = e.target.closest('.ct-office');
+    if (!btn || !list.contains(btn)) return;
+    e.preventDefault();
+    e.stopPropagation();
+  }});
+}})();
 </script>'''
     doc('iletisim.html', 'İletişim — CYF Tech',
-        'CYF Tech ile iletişime geçin: 0543 791 10 61 · info@cyftech.com.tr · Yarhasanlar Mh. 2300 Sk. No:3, Şehzadeler / Manisa.',
+        'CYF Tech ile iletişime geçin: 0543 791 10 61 · info@cyftech.com.tr · Hürriyet Mh. Sevda Sk. No:23, Kartal / İstanbul · Manisa şubesi.',
         body, 'iletisim', css=('iletisim.css',), head=ld(BIZ_LD))
 
 
@@ -996,12 +1069,15 @@ def project_section(i, p):
     roles = ''.join(f'<div class="pj-role">{icon(ic, 20)}<div><b>{t}</b><span>{x}</span></div></div>' for ic, t, x in d['roles'])
     gallery = ''
     if d['gallery']:
-        shots = ''.join(f'<figure class="pj-shot"><img src="assets/img/proje/{p["slug"]}/{f}.webp" alt="{p["ad"]} — {cap}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
-                        for f, cap in d['gallery'])
+        shots = ''.join(
+            f'<figure class="pj-shot"><button type="button" class="pj-shot-open" data-full="assets/img/proje/{p["slug"]}/{f}.webp" data-caption="{cap}" aria-label="{cap} — büyüt">'
+            f'<img src="assets/img/proje/{p["slug"]}/{f}.webp" alt="{p["ad"]} — {cap}" loading="lazy" draggable="false"></button>'
+            f'<figcaption>{cap}</figcaption></figure>'
+            for f, cap in d['gallery'])
         gallery = f'''
     <div class="pj-block">
       <div class="eyebrow">// EKRANLAR</div>
-      <div class="pj-gallery">{shots}</div>
+      <div class="pj-gallery" tabindex="0" aria-label="Ekran görüntüleri">{shots}</div>
     </div>'''
     tech = ''.join(f'<span>{t}</span>' for t in d['tech'])
     return f'''<section class="pj tone{' pj-alt' if i % 2 else ''}" id="{p['slug']}" style="--c:{d['c']};--accent:{d['c']}">
@@ -1592,8 +1668,9 @@ def data_post(post):
         <div class="eyebrow">// BU YAZIDA</div>
         <ol class="bi-toc">{toc}</ol>
       </nav>'''
-    with open(os.path.join(OUT, post['img']), 'w', encoding='utf-8', newline='\n') as f:
-        f.write(cover_svg(post))
+    if post['img'].endswith('.svg'):
+        with open(os.path.join(OUT, post['img']), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(cover_svg(post))
     post_page(post, post['crumb'], post['h1'], '', article, box, post['desc'], faq=post['faq'])
 
 

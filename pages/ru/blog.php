@@ -22,11 +22,11 @@
 <link rel="preload" href="/assets/fonts/SpaceGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/blog.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261101a">
-<script src="../assets/js/site.js?v=20261101a" defer></script>
-<script src="../assets/js/ambient.js?v=20261101a" defer></script>
+<link rel="stylesheet" href="../assets/css/site.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/blog.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261203g">
+<script src="../assets/js/site.js?v=20261203g" defer></script>
+<script src="../assets/js/ambient.js?v=20261203g" defer></script>
 <link rel="alternate" hreflang="tr" href="https://cyftech.com.tr/blog">
 <link rel="alternate" hreflang="en" href="https://cyftech.com.tr/en/blog">
 <link rel="alternate" hreflang="de" href="https://cyftech.com.tr/de/blog">
@@ -122,7 +122,7 @@
 })();</script>
 <a class="sr-only" href="#icerik">Перейти к содержимому</a>
 <header class="site-head">
-  <a class="logo" href="./" aria-label="cyftech главная страница" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+  <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
   <nav class="nav" aria-label="Главное меню">
     <div class="nav-dd">
       <button type="button" aria-haspopup="true">Услуги <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -166,7 +166,7 @@
       <h1 class="h1">Блог и <span class="accent">новости.</span></h1>
       <p class="lead" style="margin-top:24px">Материалы о технологиях, разработке ПО и развитии отрасли; свежие новости и объявления CYF Tech.</p></div><div><div class="bl-term" aria-hidden="true">
         <div class="bl-bar"><i></i><i></i><i></i><span>~/cyftech/blog</span></div>
-        <div class="bl-screen"><p><span class="bl-p">$</span> git log --oneline</p><ul><li style="--i:0"><span class="bl-h">da86c96</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">веб-дизайн:</span> 7 вещей, которые нужно знать перед заказом корпоративного сайта</li><li style="--i:1"><span class="bl-h">483bdc8</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">веб-дизайн:</span> Стоимость сайта в 2026 году: 9 факторов, определяющих цену</li><li style="--i:2"><span class="bl-h">59eef87</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">seo:</span> Что такое SEO? Простое и практичное руководство для начинающих на 2026 год</li><li style="--i:3"><span class="bl-h">1b3c2b9</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">e-commerce:</span> Как создать интернет-магазин в 2026 году: пошаговая дорожная карта</li><li style="--i:4"><span class="bl-h">1496763</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">мобильное приложение:</span> Стоимость разработки мобильного приложения в 2026 году: 8 статей расходов</li><li style="--i:5"><span class="bl-h">4617861</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">разработка:</span> WordPress или индивидуальная разработка? Как выбрать правильную платформу</li><li style="--i:6"><span class="bl-h">8f0b6dd</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">seo:</span> Локальное SEO и Google Business Profile: как выделиться на картах</li><li style="--i:7"><span class="bl-h">5179c62</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">искусственный интеллект:</span> ИИ для малого и среднего бизнеса: 10 практических сценариев и дорожная карта</li><li style="--i:8"><span class="bl-d">… +14</span></li></ul><p style="--i:9"><span class="bl-p">$</span> <span class="bl-caret"></span></p></div>
+        <div class="bl-screen"><p><span class="bl-p">$</span> git log --oneline</p><ul><li style="--i:0"><span class="bl-h">da86c96</span> <span class="bl-d">2026-12-02</span> <span class="bl-k">web tasarım:</span> Kurumsal Web Sitesi Yaptırmadan Önce Bilmeniz Gereken 7 Şey</li><li style="--i:1"><span class="bl-h">483bdc8</span> <span class="bl-d">2026-11-28</span> <span class="bl-k">web tasarım:</span> Web Sitesi Fiyatları 2026: Maliyeti Belirleyen 9 Faktör</li><li style="--i:2"><span class="bl-h">59eef87</span> <span class="bl-d">2026-11-22</span> <span class="bl-k">seo:</span> SEO Nedir? 2026 İçin Sade ve Uygulanabilir Başlangıç Rehberi</li><li style="--i:3"><span class="bl-h">1b3c2b9</span> <span class="bl-d">2026-11-17</span> <span class="bl-k">e-ticaret:</span> E-Ticaret Sitesi Kurma Rehberi 2026: Adım Adım Yol Haritası</li><li style="--i:4"><span class="bl-h">1496763</span> <span class="bl-d">2026-11-11</span> <span class="bl-k">mobil uygulama:</span> Mobil Uygulama Geliştirme Maliyeti 2026: Fiyatı Belirleyen 8 Kalem</li><li style="--i:5"><span class="bl-h">4617861</span> <span class="bl-d">2026-11-05</span> <span class="bl-k">yazılım:</span> WordPress mi Özel Yazılım mı? Doğru Altyapıyı Seçme Rehberi</li><li style="--i:6"><span class="bl-h">8f0b6dd</span> <span class="bl-d">2026-10-29</span> <span class="bl-k">seo:</span> Yerel SEO ve Google İşletme Profili: Haritalarda Öne Çıkma Rehberi</li><li style="--i:7"><span class="bl-h">5179c62</span> <span class="bl-d">2026-10-23</span> <span class="bl-k">yapay zekâ:</span> KOBİ’ler İçin Yapay Zekâ: 10 Pratik Kullanım Alanı ve Yol Haritası</li><li style="--i:8"><span class="bl-d">… +14</span></li></ul><p style="--i:9"><span class="bl-p">$</span> <span class="bl-caret"></span></p></div>
       </div></div></div>
   </div>
 </section>
@@ -177,7 +177,7 @@
       <div class="bl-feat-img"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div>
       <div class="bl-feat-body">
         <span class="bl-flag">ГЛАВНОЕ</span>
-        <div class="bl-meta"><b>Веб-дизайн</b><span>·</span><time datetime="2026-10-31">31 октября 2026</time><span>·</span>6 мин чтения</div>
+        <div class="bl-meta"><b>Web Tasarım</b><span>·</span><time datetime="2026-12-02">2 Aralık 2026</time><span>·</span>6 dk okuma</div>
         <h2 class="h2">7 вещей, которые нужно знать перед заказом корпоративного сайта</h2>
         <p>От цели до мобильной адаптации, от скорости до SEO и поддержки после запуска: мы собрали вопросы, которые стоит задать до инвестиций в новый сайт, и самые частые ошибки.</p>
         <span class="link-arrow">Читать статью →</span>
@@ -191,154 +191,154 @@
     <div class="sec-head" data-num="01"><div><div class="eyebrow">// ВСЕ СТАТЬИ</div><h2 class="h2">Лента публикаций.</h2></div><p class="muted">Опубликовано 22 статьи. Новые материалы появляются в начале ленты.</p></div>
     <div class="bl-filter" role="group" aria-label="Фильтр по категориям"><button type="button" class="bl-chip" data-kat="" aria-pressed="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Все</span><i>22</i></button><button type="button" class="bl-chip" data-kat="Yazılım" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>Разработка ПО</span><i>5</i></button><button type="button" class="bl-chip" data-kat="SEO" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>SEO</span><i>4</i></button><button type="button" class="bl-chip" data-kat="Web Tasarım" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg><span>Веб-дизайн</span><i>4</i></button><button type="button" class="bl-chip" data-kat="Dijital Pazarlama" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Digital-маркетинг</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Mobil Uygulama" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Мобильные приложения</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Güvenlik" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Безопасность</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Haber" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg><span>Новости</span><i>1</i></button><button type="button" class="bl-chip" data-kat="E-Ticaret" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 13v8h14v-8M10 21v-5h4v5"/></svg><span>E-commerce</span><i>1</i></button><button type="button" class="bl-chip" data-kat="Yapay Zekâ" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Искусственный интеллект</span><i>1</i></button></div>
     <div class="bl-log">
-      <a class="bl-row reveal" href="kurumsal-web-sitesi-rehberi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+      <a class="bl-row reveal" href="kurumsal-web-sitesi-rehberi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-12-02"><b>2</b><span>Ara 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">da86c96</span><b>Веб-дизайн</b><span>·</span>6 мин чтения</div>
           <h3 class="h3">7 вещей, которые нужно знать перед заказом корпоративного сайта</h3>
           <p>От цели до мобильной адаптации, от скорости до SEO и поддержки после запуска: мы собрали вопросы, которые стоит задать до инвестиций в новый сайт, и самые частые ошибки.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-fiyatlari" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-fiyatlari" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-11-28"><b>28</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">483bdc8</span><b>Веб-дизайн</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Цены на сайты в 2026 году: 9 факторов, определяющих стоимость</h3>
           <p>За один и тот же сайт одна компания просит 10 тысяч, другая — 150 тысяч TL. Рассказываем о 9 факторах, определяющих стоимость сайта, о ежегодных расходах и о том, как правильно сравнивать предложения.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-fiyatlari.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="seo-nedir" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-fiyatlari.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="seo-nedir" data-kat="SEO"><time class="bl-date" datetime="2026-11-22"><b>22</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">59eef87</span><b>SEO</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Что такое SEO? Простое и практичное руководство для начинающих на 2026 год</h3>
           <p>Что такое SEO, как Google находит и ранжирует страницы и что изменили ИИ-обзоры? Пошаговое руководство без жаргона для владельцев бизнеса.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/seo-nedir.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="e-ticaret-sitesi-kurma-rehberi" data-kat="E-Ticaret"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/seo-nedir.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="e-ticaret-sitesi-kurma-rehberi" data-kat="E-Ticaret"><time class="bl-date" datetime="2026-11-17"><b>17</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 13v8h14v-8M10 21v-5h4v5"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1b3c2b9</span><b>E-commerce</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Как создать интернет-магазин в 2026 году: пошаговая дорожная карта</h3>
           <p>От регистрации компании до записи в ETBİS, от интернет-эквайринга до договора дистанционной продажи и доставки — все шаги запуска интернет-магазина в Турции в одном руководстве.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/e-ticaret-sitesi-kurma-rehberi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="mobil-uygulama-gelistirme-maliyeti" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/e-ticaret-sitesi-kurma-rehberi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="mobil-uygulama-gelistirme-maliyeti" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-11-11"><b>11</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1496763</span><b>Мобильные приложения</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Стоимость разработки мобильного приложения в 2026 году: 8 статей расходов</h3>
           <p>Почему одно мобильное приложение стоит 250 тысяч TL, а другое — 3 миллиона TL? Разбираем по пунктам объём работ, платформы, бэкенд, дизайн, сборы магазинов приложений и поддержку.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/mobil-uygulama-gelistirme-maliyeti.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="wordpress-mi-ozel-yazilim-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/mobil-uygulama-gelistirme-maliyeti.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="wordpress-mi-ozel-yazilim-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-11-05"><b>5</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">4617861</span><b>Разработка ПО</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">WordPress или заказная разработка? Как выбрать правильную платформу</h3>
           <p>Готовая платформа — быстро и экономно, индивидуальная разработка — гибко и полностью ваше. Сравниваем WordPress и заказное ПО по стоимости, безопасности, скорости и масштабированию и помогаем выбрать подходящий вариант.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/wordpress-mi-ozel-yazilim-mi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="yerel-seo-google-isletme-profili" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/wordpress-mi-ozel-yazilim-mi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="yerel-seo-google-isletme-profili" data-kat="SEO"><time class="bl-date" datetime="2026-10-29"><b>29</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">8f0b6dd</span><b>SEO</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Локальное SEO и профиль компании в Google: как выделиться на картах</h3>
           <p>Почему по запросам «рядом со мной» показывается конкурент, а не вы? Как стать заметным на картах с помощью Google Business Profile, отзывов, единообразия NAP и локальных страниц.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/yerel-seo-google-isletme-profili.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kobiler-icin-yapay-zeka" data-kat="Yapay Zekâ"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/yerel-seo-google-isletme-profili.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kobiler-icin-yapay-zeka" data-kat="Yapay Zekâ"><time class="bl-date" datetime="2026-10-23"><b>23</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">5179c62</span><b>Искусственный интеллект</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">ИИ для малого и среднего бизнеса: 10 практических сценариев и дорожная карта</h3>
           <p>Искусственный интеллект больше не прерогатива крупных компаний. Мы собрали 10 конкретных сценариев, доступных МСБ уже сегодня, актуальные данные об использовании ИИ в Турции, риски с точки зрения KVKK и план старта небольшими шагами.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/kobiler-icin-yapay-zeka.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="site-hizi-core-web-vitals" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/kobiler-icin-yapay-zeka.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="site-hizi-core-web-vitals" data-kat="SEO"><time class="bl-date" datetime="2026-10-16"><b>16</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">c88aa60</span><b>SEO</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Core Web Vitals и скорость сайта: руководство по LCP, INP, CLS (2026)</h3>
           <p>Что означают LCP, INP и CLS, какие пороги считаются хорошими, как их измерять и улучшать? Простым языком рассказываем о Core Web Vitals и ускорении сайта.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/site-hizi-core-web-vitals.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kvkk-uyumlu-web-sitesi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/site-hizi-core-web-vitals.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kvkk-uyumlu-web-sitesi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-09"><b>9</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">6050e47</span><b>Безопасность</b><span>·</span>9 мин чтения</div>
           <h3 class="h3">Сайт в соответствии с KVKK: уведомление, cookie и явное согласие</h3>
           <p>От контактной формы до cookie-баннера, от Google Analytics до VERBİS: какие шаги нужны, чтобы привести сайт в соответствие с KVKK, с учётом руководства Ведомства по cookie 2025 года.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/kvkk-uyumlu-web-sitesi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="native-mi-cross-platform-mu" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/kvkk-uyumlu-web-sitesi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="native-mi-cross-platform-mu" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-02"><b>2</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">88c7181</span><b>Мобильные приложения</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Нативная или кроссплатформенная разработка? Сравнение Flutter и React Native</h3>
           <p>Два отдельных приложения на Swift и Kotlin или единая кодовая база на Flutter или React Native? Сравнение, которое поможет принять верное решение с точки зрения производительности, стоимости, команды и поддержки.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/native-mi-cross-platform-mu.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="ozel-yazilim-gelistirme" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/native-mi-cross-platform-mu.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="ozel-yazilim-gelistirme" data-kat="Yazılım"><time class="bl-date" datetime="2026-09-25"><b>25</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">d457165</span><b>Разработка ПО</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Заказная разработка ПО: когда она нужна и как идёт процесс?</h3>
           <p>Готовых программ уже не хватает? Рассказываем, когда заказная разработка оправдана, как выглядит процесс шаг за шагом, что влияет на стоимость и что обязательно должно быть в договоре.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/ozel-yazilim-gelistirme.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="google-ads-mi-seo-mu" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/ozel-yazilim-gelistirme.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="google-ads-mi-seo-mu" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-09-18"><b>18</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">b85b32c</span><b>Digital-маркетинг</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Google Ads или SEO? Куда вложить бюджет (2026)</h3>
           <p>Реклама приносит трафик сразу, но останавливается вместе с бюджетом; SEO стартует медленно, но накапливает эффект. Сравниваем, что, когда и в какой пропорции имеет смысл именно для вашего бизнеса.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/google-ads-mi-seo-mu.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="donusum-odakli-web-tasarim" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/google-ads-mi-seo-mu.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="donusum-odakli-web-tasarim" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-09-11"><b>11</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">f017d9e</span><b>Веб-дизайн</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Конверсионный веб-дизайн: принципы, превращающие посетителей в клиентов</h3>
           <p>Не каждый красивый сайт продаёт. Рассказываем об основных принципах конверсионного веб-дизайна с практическими советами о первом экране, CTA, формах, доверии, скорости и аналитике.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/donusum-odakli-web-tasarim.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="teknik-seo-kontrol-listesi" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/donusum-odakli-web-tasarim.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="teknik-seo-kontrol-listesi" data-kat="SEO"><time class="bl-date" datetime="2026-09-04"><b>4</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1e8c5de</span><b>SEO</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Чек-лист по техническому SEO 2026: 30 пунктов для аудита сайта</h3>
           <p>Если контент хороший, а Google не видит ваши страницы, проблема, скорее всего, техническая. Пошаговый чек-лист по сканированию, индексации, скорости, структурированным данным и ИИ-краулерам.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/teknik-seo-kontrol-listesi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="alan-adi-ve-hosting-secimi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/teknik-seo-kontrol-listesi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="alan-adi-ve-hosting-secimi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-08-27"><b>27</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">dc66376</span><b>Веб-дизайн</b><span>·</span>9 мин чтения</div>
           <h3 class="h3">Выбор домена и хостинга: .com.tr, TRABİS и серверы</h3>
           <p>.com или .com.tr, что такое TRABİS, на кого должен быть зарегистрирован домен и какой хостинг вам подходит? Практическое руководство, чтобы правильно заложить фундамент сайта.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/alan-adi-ve-hosting-secimi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-guvenligi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/alan-adi-ve-hosting-secimi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-guvenligi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-08-20"><b>20</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">4da070c</span><b>Безопасность</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Безопасность сайта и SSL: руководство для малого и среднего бизнеса на 2026 год</h3>
           <p>Достаточно ли SSL-сертификата? Практические способы защитить сайт с помощью обновлений, надёжного доступа, резервного копирования, файрвола и OWASP Top 10, а также о сокращении сроков действия SSL.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-guvenligi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="landing-page-rehberi" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-guvenligi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="landing-page-rehberi" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-08-12"><b>12</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">64bcd0f</span><b>Digital-маркетинг</b><span>·</span>10 мин чтения</div>
           <h3 class="h3">Что такое лендинг и как его создать? Пошаговое руководство</h3>
           <p>Платить за рекламу и отправлять посетителей на главную страницу — значит тратить бюджет впустую. Рассказываем, что такое лендинг, какие бывают его виды, из чего он состоит и как создать его шаг за шагом.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/landing-page-rehberi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="masaustu-mu-web-uygulamasi-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/landing-page-rehberi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="masaustu-mu-web-uygulamasi-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-08-05"><b>5</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">2730961</span><b>Разработка ПО</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Десктопное или веб-приложение? Руководство по правильному выбору</h3>
           <p>Устанавливаемая программа для Windows или веб-приложение в браузере? Мы сравнили оба подхода по работе офлайн, доступу к оборудованию, безопасности, стоимости и обновлениям.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/masaustu-mu-web-uygulamasi-mi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="apartman-yonetim-yazilimi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/masaustu-mu-web-uygulamasi-mi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="apartman-yonetim-yazilimi" data-kat="Yazılım"><time class="bl-date" datetime="2026-07-28"><b>28</b><span>Tem 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">f29ec96</span><b>Разработка ПО</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">9 критериев выбора программы для управления жилым домом</h3>
           <p>От учёта взносов до KVKK, от онлайн-оплаты до отчётности: мы беспристрастно собрали критерии выбора программы для управления домом или жилым комплексом, соответствие Закону о кондоминиумах и чек-лист.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/apartman-yonetim-yazilimi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="restoran-adisyon-sistemi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>окт. 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/apartman-yonetim-yazilimi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="restoran-adisyon-sistemi" data-kat="Yazılım"><time class="bl-date" datetime="2026-07-18"><b>18</b><span>Tem 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1188e94</span><b>Разработка ПО</b><span>·</span>8 мин чтения</div>
           <h3 class="h3">Как выбрать POS-систему для ресторана: руководство по программам учёта заказов</h3>
           <p>От экрана официанта до кухонного дисплея, от интеграции с кассовым аппаратом до e-Adisyon, от отчётности по филиалам до запрета платы за обслуживание (kuver): в беспристрастном руководстве собрали всё, на что стоит смотреть при выборе ресторанной POS-системы.</p><span class="bl-more">Читать далее →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/restoran-adisyon-sistemi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="blog-inside" data-kat="Haber"><time class="bl-date" datetime="2025-08-24"><b>24</b><span>авг. 2025</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/restoran-adisyon-sistemi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="blog-inside" data-kat="Haber"><time class="bl-date" datetime="2025-08-24"><b>24</b><span>авг. 2025</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">3a774ca</span><b>Новости</b><span>·</span>2 мин чтения</div>
@@ -373,7 +373,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="./" aria-label="cyftech главная страница" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+        <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
         <p>Надёжная точка цифрового мира. Веб-дизайн, разработка ПО и цифровые решения.</p>
       </div>
       <div>
@@ -386,7 +386,7 @@
       </div>
       <div>
         <h2>КОНТАКТЫ</h2>
-        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://maps.app.goo.gl/161gqpBeCkMonnv89" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Şehzadeler / Manisa</a></li></ul>
+        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Kartal / İstanbul</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">

@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>联系我们 — CYF Tech</title>
-<meta name="description" content="联系 CYF Tech：0543 791 10 61 · info@cyftech.com.tr · Yarhasanlar Mh. 2300 Sk. No:3, Şehzadeler / Manisa。">
+<meta name="description" content="CYF Tech ile iletişime geçin: 0543 791 10 61 · info@cyftech.com.tr · Hürriyet Mh. Sevda Sk. No:23, Kartal / İstanbul · Manisa şubesi.">
 <meta name="theme-color" content="#040814">
 <meta property="og:title" content="联系我们 — CYF Tech">
-<meta property="og:description" content="联系 CYF Tech：0543 791 10 61 · info@cyftech.com.tr · Yarhasanlar Mh. 2300 Sk. No:3, Şehzadeler / Manisa。">
+<meta property="og:description" content="CYF Tech ile iletişime geçin: 0543 791 10 61 · info@cyftech.com.tr · Hürriyet Mh. Sevda Sk. No:23, Kartal / İstanbul · Manisa şubesi.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cyftech.com.tr/zh/iletisim">
 <meta property="og:site_name" content="CYF Tech">
@@ -17,17 +17,17 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://cyftech.com.tr/zh/iletisim">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "CYF Tech", "url": "https://cyftech.com.tr/zh/", "image": "https://cyftech.com.tr/assets/img/og/cyftech.jpg", "logo": "https://cyftech.com.tr/assets/img/logo/ico.png", "email": "info@cyftech.com.tr", "telephone": "+90 543 791 10 61", "address": {"@type": "PostalAddress", "streetAddress": "Yarhasanlar Mh. 2300 Sk. No:3 Daire:1", "addressLocality": "Şehzadeler", "addressRegion": "Manisa", "addressCountry": "TR"}, "areaServed": "TR", "hasMap": "https://maps.app.goo.gl/161gqpBeCkMonnv89"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "CYF Tech", "url": "https://cyftech.com.tr/zh/", "image": "https://cyftech.com.tr/assets/img/og/cyftech.jpg", "logo": "https://cyftech.com.tr/assets/img/logo/ico.png", "email": "info@cyftech.com.tr", "telephone": "+90 543 791 10 61", "address": {"@type": "PostalAddress", "streetAddress": "Hürriyet Mh. Sevda Sk. No:23 Kat:4 Daire:8", "addressLocality": "Kartal", "addressRegion": "İstanbul", "addressCountry": "TR"}, "areaServed": "TR", "hasMap": "https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul"}</script>
 <link rel="icon" type="image/png" href="../assets/img/logo/ico.png">
 <script>try{var t=localStorage.getItem('cyf-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.setAttribute('data-theme',t);if(!sessionStorage.getItem('cyf-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
 <link rel="preload" href="/assets/fonts/SpaceGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/iletisim.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261101a">
-<script src="../assets/js/site.js?v=20261101a" defer></script>
-<script src="../assets/js/ambient.js?v=20261101a" defer></script>
+<link rel="stylesheet" href="../assets/css/site.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/iletisim.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261203g">
+<script src="../assets/js/site.js?v=20261203g" defer></script>
+<script src="../assets/js/ambient.js?v=20261203g" defer></script>
 <link rel="alternate" hreflang="tr" href="https://cyftech.com.tr/iletisim">
 <link rel="alternate" hreflang="en" href="https://cyftech.com.tr/en/iletisim">
 <link rel="alternate" hreflang="de" href="https://cyftech.com.tr/de/iletisim">
@@ -123,7 +123,7 @@
 })();</script>
 <a class="sr-only" href="#icerik">跳到正文</a>
 <header class="site-head">
-  <a class="logo" href="./" aria-label="cyftech 首页" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+  <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
   <nav class="nav" aria-label="主菜单">
     <div class="nav-dd">
       <button type="button" aria-haspopup="true">服务 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -175,7 +175,10 @@
       <div class="eyebrow">// 合作流程</div>
       <h2 class="h2">从留言到报价，只需三步。</h2>
       <ol class="steps"><li><span class="n">01</span><div><b>审阅您的留言</b><span>我们会认真阅读您的需求，了解您的目标。</span></div></li><li><span class="n">02</span><div><b>与您沟通</b><span>通过一次简短的沟通，共同明确项目范围与预期。</span></div></li><li><span class="n">03</span><div><b>提交报价</b><span>我们为您准备包含范围、时间安排和价格的专属报价。</span></div></li></ol>
-      <div class="ct-mini"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Yarhasanlar Mh. 2300 Sk. No:3 Daire:1</b><span>Şehzadeler / Manisa</span></div></div>
+      <div class="ct-minis">
+        <div class="ct-mini"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Hürriyet Mh. Sevda Sk. No:23 Kat:4 Daire:8</b><span>Kartal / İstanbul</span></div></div>
+        <div class="ct-mini"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Yarhasanlar Mh. 2300 Sk. No:3 Daire:1</b><span>Şehzadeler / Manisa</span></div></div>
+      </div>
     </aside>
 
     <div class="ct-editor reveal">
@@ -204,17 +207,14 @@
 </section>
 
 <section class="ct-loc">
-  <div class="ct-map"><iframe title="CYF Tech 办公室位置" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6234.998530286844!2d27.426501!3d38.614394!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b99d0c71cffc89%3A0x4cbce09a63a2e25b!2zQ1lGIFRlY2ggeWF6xLFsxLFt!5e0!3m2!1str!2str!4v1760401938035!5m2!1str!2str" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><button class="map-shield" type="button" aria-label="启用地图"><div class="map-hint"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L2.5 15a1.5 1.5 0 0 1 2.5-1.6L8 16"/></svg>点击以使用地图</div></button></div>
+  <div class="ct-map"><iframe id="ct-map" title="CYF Tech 办公室位置" src="https://maps.google.com/maps?q=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23,+Kartal,+%C4%B0stanbul&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><button class="map-shield" type="button" aria-label="启用地图"><div class="map-hint"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L2.5 15a1.5 1.5 0 0 1 2.5-1.6L8 16"/></svg>点击以使用地图</div></button></div>
   <div class="wrap">
     <div class="ct-card reveal">
-      <div class="ct-pin"><span class="ct-ping" aria-hidden="true"></span><b>CYF Tech</b><small>总部办公室</small></div>
-      <div class="ct-addr">Yarhasanlar Mh. 2300 Sk.<br>No:3 Daire:1<br><span>Şehzadeler / Manisa</span></div>
-      <ul class="ct-offices">
-        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg><div><b>马尼萨</b><span>总部</span></div></li>
-        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg><div><b>伊斯坦布尔</b><span>Kartal</span></div></li>
-      </ul>
-      <div class="ct-actions"><a class="btn btn-primary btn-sm" href="https://maps.app.goo.gl/161gqpBeCkMonnv89" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>获取路线</a><a class="btn btn-sm" href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>致电</a></div>
-      <span class="ct-tag" aria-hidden="true">38.6144, 27.4265</span>
+      <div class="ct-pin"><span class="ct-ping" aria-hidden="true"></span><b>CYF Tech</b><small id="ct-label">Merkez ofis · İstanbul</small></div>
+      <div class="ct-addr" id="ct-addr">Hürriyet Mh. Sevda Sk.<br>No:23 Kat:4 Daire:8<br><span>Kartal / İstanbul</span></div>
+      <ul class="ct-offices" role="tablist" aria-label="Ofis seçimi"><li><button type="button" class="ct-office is-active" data-office="istanbul" data-embed="https://maps.google.com/maps?q=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23,+Kartal,+%C4%B0stanbul&amp;z=17&amp;output=embed" data-maps="https://www.google.com/maps/search/?api=1&amp;query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul" data-coords="40.9050, 29.1880" data-label="Merkez ofis · İstanbul" data-addr="Hürriyet Mh. Sevda Sk.&lt;br&gt;No:23 Kat:4 Daire:8&lt;br&gt;&lt;span&gt;Kartal / İstanbul&lt;/span&gt;" aria-selected="true"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg><span><b>İstanbul</b><span>Merkez · Kartal</span></span></button></li><li><button type="button" class="ct-office" data-office="manisa" data-embed="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6234.998530286844!2d27.426501!3d38.614394!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b99d0c71cffc89%3A0x4cbce09a63a2e25b!2zQ1lGIFRlY2ggeWF6xLFsxLFt!5e0!3m2!1str!2str!4v1760401938035!5m2!1str!2str" data-maps="https://maps.app.goo.gl/161gqpBeCkMonnv89" data-coords="38.6144, 27.4265" data-label="Şube · Manisa" data-addr="Yarhasanlar Mh. 2300 Sk.&lt;br&gt;No:3 Daire:1&lt;br&gt;&lt;span&gt;Şehzadeler / Manisa&lt;/span&gt;" aria-selected="false"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg><span><b>Manisa</b><span>Şube · Şehzadeler</span></span></button></li></ul>
+      <div class="ct-actions"><a class="btn btn-primary btn-sm" id="ct-directions" href="https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>获取路线</a><a class="btn btn-sm" href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>致电</a></div>
+      <span class="ct-tag" id="ct-coords" aria-hidden="true">40.9050, 29.1880</span>
     </div>
   </div>
 </section>
@@ -230,13 +230,49 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
   lines.push(f.name.value + ' <' + f.mail.value + '>');
   window.location.href = 'mailto:info@cyftech.com.tr?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
 });
+(function () {
+  var map = document.getElementById('ct-map');
+  var addr = document.getElementById('ct-addr');
+  var label = document.getElementById('ct-label');
+  var coords = document.getElementById('ct-coords');
+  var dir = document.getElementById('ct-directions');
+  var shield = document.querySelector('.ct-map .map-shield');
+  var list = document.querySelector('.ct-offices');
+  if (!list || !map) return;
+  var select = function (btn) {
+    if (!btn || btn.classList.contains('is-active')) return;
+    list.querySelectorAll('.ct-office').forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-selected', 'false'); });
+    btn.classList.add('is-active');
+    btn.setAttribute('aria-selected', 'true');
+    map.src = btn.getAttribute('data-embed');
+    addr.innerHTML = btn.getAttribute('data-addr');
+    label.textContent = btn.getAttribute('data-label');
+    coords.textContent = btn.getAttribute('data-coords');
+    dir.href = btn.getAttribute('data-maps');
+    if (shield) shield.classList.remove('off');
+  };
+  // pointerdown: tek basışta geç (özel imleç / harita kalkanı click'i yutmasın)
+  list.addEventListener('pointerdown', function (e) {
+    var btn = e.target.closest('.ct-office');
+    if (!btn || !list.contains(btn)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    select(btn);
+  });
+  list.addEventListener('click', function (e) {
+    var btn = e.target.closest('.ct-office');
+    if (!btn || !list.contains(btn)) return;
+    e.preventDefault();
+    e.stopPropagation();
+  });
+})();
 </script>
 </main>
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="./" aria-label="cyftech 首页" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+        <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
         <p>值得信赖的数字化伙伴。网站设计、软件开发与数字化解决方案。</p>
       </div>
       <div>
@@ -249,7 +285,7 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
       </div>
       <div>
         <h2>联系我们</h2>
-        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://maps.app.goo.gl/161gqpBeCkMonnv89" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Şehzadeler / Manisa</a></li></ul>
+        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Kartal / İstanbul</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">

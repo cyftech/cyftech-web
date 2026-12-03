@@ -43,13 +43,23 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     shot(os.path.join(ROOT, 'tools', 'og', 'default.html'), 1200, 630, os.path.join(OUT, 'cyftech.jpg'))
     n = 1
+    raster = {os.path.splitext(os.path.basename(p))[0]: p for p in
+              glob.glob(os.path.join(ROOT, 'assets', 'img', 'blog', '*.webp')) +
+              glob.glob(os.path.join(ROOT, 'assets', 'img', 'blog', '*.jpeg')) +
+              glob.glob(os.path.join(ROOT, 'assets', 'img', 'blog', '*.jpg')) +
+              glob.glob(os.path.join(ROOT, 'assets', 'img', 'blog', '*.png'))}
     for svg in sorted(glob.glob(os.path.join(ROOT, 'assets', 'img', 'blog', '*.svg'))):
         slug = os.path.basename(svg)[:-4]
+        if slug in raster:
+            continue
         shot(svg, 1200, 675, os.path.join(OUT, slug + '.jpg'))
         n += 1
-    # posts with a photo cover (build.py POSTS: href -> img)
-    for slug, img in [('blog-inside', 'ulketv.webp')]:
-        cover(os.path.join(ROOT, 'assets', 'img', 'blog', img), os.path.join(OUT, slug + '.jpg'))
+    # photo covers (data posts + featured posts)
+    for slug, path in sorted(raster.items()):
+        if slug in ('blog', '01', '02', '03'):
+            continue
+        out_slug = 'blog-inside' if slug == 'ulketv' else slug
+        cover(path, os.path.join(OUT, out_slug + '.jpg'))
         n += 1
     print(f'og: {n} images -> assets/img/og/')
 

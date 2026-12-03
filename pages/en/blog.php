@@ -22,11 +22,11 @@
 <link rel="preload" href="/assets/fonts/SpaceGrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/JetBrainsMono-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/SpaceGrotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/blog.css?v=20261101a">
-<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261101a">
-<script src="../assets/js/site.js?v=20261101a" defer></script>
-<script src="../assets/js/ambient.js?v=20261101a" defer></script>
+<link rel="stylesheet" href="../assets/css/site.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/blog.css?v=20261203g">
+<link rel="stylesheet" href="../assets/css/theme-light.css?v=20261203g">
+<script src="../assets/js/site.js?v=20261203g" defer></script>
+<script src="../assets/js/ambient.js?v=20261203g" defer></script>
 <link rel="alternate" hreflang="tr" href="https://cyftech.com.tr/blog">
 <link rel="alternate" hreflang="en" href="https://cyftech.com.tr/en/blog">
 <link rel="alternate" hreflang="de" href="https://cyftech.com.tr/de/blog">
@@ -120,7 +120,7 @@
 })();</script>
 <a class="sr-only" href="#icerik">Skip to content</a>
 <header class="site-head">
-  <a class="logo" href="./" aria-label="cyftech home page" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+  <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
   <nav class="nav" aria-label="Main menu">
     <div class="nav-dd">
       <button type="button" aria-haspopup="true">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -164,7 +164,7 @@
       <h1 class="h1">Blog and <span class="accent">news.</span></h1>
       <p class="lead" style="margin-top:24px">Articles on technology, software and industry developments, plus the latest announcements and news from CYF Tech.</p></div><div><div class="bl-term" aria-hidden="true">
         <div class="bl-bar"><i></i><i></i><i></i><span>~/cyftech/blog</span></div>
-        <div class="bl-screen"><p><span class="bl-p">$</span> git log --oneline</p><ul><li style="--i:0"><span class="bl-h">da86c96</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">web design:</span> 7 Things to Know Before Commissioning a Corporate Website</li><li style="--i:1"><span class="bl-h">483bdc8</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">web design:</span> Website Prices in 2026: 9 Factors That Determine the Cost</li><li style="--i:2"><span class="bl-h">59eef87</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">seo:</span> What Is SEO? A Simple, Practical Beginner’s Guide for 2026</li><li style="--i:3"><span class="bl-h">1b3c2b9</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">e-commerce:</span> How to Set Up an E-Commerce Site in 2026: A Step-by-Step Roadmap</li><li style="--i:4"><span class="bl-h">1496763</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">mobile app:</span> Mobile App Development Cost in 2026: 8 Items That Set the Price</li><li style="--i:5"><span class="bl-h">4617861</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">software:</span> WordPress or Custom Software? A Guide to Choosing the Right Platform</li><li style="--i:6"><span class="bl-h">8f0b6dd</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">seo:</span> Local SEO and Google Business Profile: A Guide to Standing Out on Maps</li><li style="--i:7"><span class="bl-h">5179c62</span> <span class="bl-d">2026-10-31</span> <span class="bl-k">ai:</span> AI for SMEs: 10 Practical Use Cases and a Roadmap</li><li style="--i:8"><span class="bl-d">… +14</span></li></ul><p style="--i:9"><span class="bl-p">$</span> <span class="bl-caret"></span></p></div>
+        <div class="bl-screen"><p><span class="bl-p">$</span> git log --oneline</p><ul><li style="--i:0"><span class="bl-h">da86c96</span> <span class="bl-d">2026-12-02</span> <span class="bl-k">web tasarım:</span> Kurumsal Web Sitesi Yaptırmadan Önce Bilmeniz Gereken 7 Şey</li><li style="--i:1"><span class="bl-h">483bdc8</span> <span class="bl-d">2026-11-28</span> <span class="bl-k">web tasarım:</span> Web Sitesi Fiyatları 2026: Maliyeti Belirleyen 9 Faktör</li><li style="--i:2"><span class="bl-h">59eef87</span> <span class="bl-d">2026-11-22</span> <span class="bl-k">seo:</span> SEO Nedir? 2026 İçin Sade ve Uygulanabilir Başlangıç Rehberi</li><li style="--i:3"><span class="bl-h">1b3c2b9</span> <span class="bl-d">2026-11-17</span> <span class="bl-k">e-ticaret:</span> E-Ticaret Sitesi Kurma Rehberi 2026: Adım Adım Yol Haritası</li><li style="--i:4"><span class="bl-h">1496763</span> <span class="bl-d">2026-11-11</span> <span class="bl-k">mobil uygulama:</span> Mobil Uygulama Geliştirme Maliyeti 2026: Fiyatı Belirleyen 8 Kalem</li><li style="--i:5"><span class="bl-h">4617861</span> <span class="bl-d">2026-11-05</span> <span class="bl-k">yazılım:</span> WordPress mi Özel Yazılım mı? Doğru Altyapıyı Seçme Rehberi</li><li style="--i:6"><span class="bl-h">8f0b6dd</span> <span class="bl-d">2026-10-29</span> <span class="bl-k">seo:</span> Yerel SEO ve Google İşletme Profili: Haritalarda Öne Çıkma Rehberi</li><li style="--i:7"><span class="bl-h">5179c62</span> <span class="bl-d">2026-10-23</span> <span class="bl-k">yapay zekâ:</span> KOBİ’ler İçin Yapay Zekâ: 10 Pratik Kullanım Alanı ve Yol Haritası</li><li style="--i:8"><span class="bl-d">… +14</span></li></ul><p style="--i:9"><span class="bl-p">$</span> <span class="bl-caret"></span></p></div>
       </div></div></div>
   </div>
 </section>
@@ -175,7 +175,7 @@
       <div class="bl-feat-img"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div>
       <div class="bl-feat-body">
         <span class="bl-flag">FEATURED</span>
-        <div class="bl-meta"><b>Web Design</b><span>·</span><time datetime="2026-10-31">31 October 2026</time><span>·</span>6 min read</div>
+        <div class="bl-meta"><b>Web Tasarım</b><span>·</span><time datetime="2026-12-02">2 Aralık 2026</time><span>·</span>6 dk okuma</div>
         <h2 class="h2">7 Things to Know Before Commissioning a Corporate Website</h2>
         <p>From purpose to mobile-friendliness, speed to SEO and post-launch maintenance: the questions to ask and the common mistakes to avoid before investing in a new website.</p>
         <span class="link-arrow">Read the article →</span>
@@ -189,154 +189,154 @@
     <div class="sec-head" data-num="01"><div><div class="eyebrow">// ALL POSTS</div><h2 class="h2">The feed.</h2></div><p class="muted">22 posts published. New content is added to the top of the feed.</p></div>
     <div class="bl-filter" role="group" aria-label="Filter by category"><button type="button" class="bl-chip" data-kat="" aria-pressed="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>All</span><i>22</i></button><button type="button" class="bl-chip" data-kat="Yazılım" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>Software</span><i>5</i></button><button type="button" class="bl-chip" data-kat="SEO" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>SEO</span><i>4</i></button><button type="button" class="bl-chip" data-kat="Web Tasarım" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg><span>Web Design</span><i>4</i></button><button type="button" class="bl-chip" data-kat="Dijital Pazarlama" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Digital Marketing</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Mobil Uygulama" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Mobile Apps</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Güvenlik" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Security</span><i>2</i></button><button type="button" class="bl-chip" data-kat="Haber" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg><span>News</span><i>1</i></button><button type="button" class="bl-chip" data-kat="E-Ticaret" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 13v8h14v-8M10 21v-5h4v5"/></svg><span>E-Commerce</span><i>1</i></button><button type="button" class="bl-chip" data-kat="Yapay Zekâ" aria-pressed="false"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>AI</span><i>1</i></button></div>
     <div class="bl-log">
-      <a class="bl-row reveal" href="kurumsal-web-sitesi-rehberi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+      <a class="bl-row reveal" href="kurumsal-web-sitesi-rehberi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-12-02"><b>2</b><span>Ara 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">da86c96</span><b>Web Design</b><span>·</span>6 min read</div>
           <h3 class="h3">7 Things to Know Before Commissioning a Corporate Website</h3>
           <p>From purpose to mobile-friendliness, speed to SEO and post-launch maintenance: the questions to ask and the common mistakes to avoid before investing in a new website.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-fiyatlari" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/01.jpeg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-fiyatlari" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-11-28"><b>28</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">483bdc8</span><b>Web Design</b><span>·</span>10 min read</div>
           <h3 class="h3">Website Prices 2026: 9 Factors That Determine the Cost</h3>
           <p>One quote for the same site can be 10,000 TL and another 150,000. TL We explain the 9 factors behind website prices, the annual running costs and how to compare quotes properly.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-fiyatlari.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="seo-nedir" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-fiyatlari.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="seo-nedir" data-kat="SEO"><time class="bl-date" datetime="2026-11-22"><b>22</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">59eef87</span><b>SEO</b><span>·</span>8 min read</div>
           <h3 class="h3">What Is SEO? A Simple, Practical Beginner’s Guide for 2026</h3>
           <p>What is SEO, how does Google find and rank a page, and what have AI overviews changed? A jargon-free, step-by-step starter guide for business owners.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/seo-nedir.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="e-ticaret-sitesi-kurma-rehberi" data-kat="E-Ticaret"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/seo-nedir.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="e-ticaret-sitesi-kurma-rehberi" data-kat="E-Ticaret"><time class="bl-date" datetime="2026-11-17"><b>17</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9zM5 13v8h14v-8M10 21v-5h4v5"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1b3c2b9</span><b>E-Commerce</b><span>·</span>10 min read</div>
           <h3 class="h3">How to Set Up an E-Commerce Site in 2026: A Step-by-Step Roadmap</h3>
           <p>From company formation to ETBİS registration, virtual POS, distance sales contracts and shipping: every step of setting up an e-commerce site in Türkiye in one guide.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/e-ticaret-sitesi-kurma-rehberi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="mobil-uygulama-gelistirme-maliyeti" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/e-ticaret-sitesi-kurma-rehberi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="mobil-uygulama-gelistirme-maliyeti" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-11-11"><b>11</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1496763</span><b>Mobile Apps</b><span>·</span>8 min read</div>
           <h3 class="h3">Mobile App Development Cost in 2026: 8 Items That Set the Price</h3>
           <p>Why can one mobile app cost 250,000 TL and another 3 million TL? We break down scope, platform, backend, design, store fees and maintenance one by one.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/mobil-uygulama-gelistirme-maliyeti.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="wordpress-mi-ozel-yazilim-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/mobil-uygulama-gelistirme-maliyeti.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="wordpress-mi-ozel-yazilim-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-11-05"><b>5</b><span>Kas 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">4617861</span><b>Software</b><span>·</span>10 min read</div>
           <h3 class="h3">WordPress or Custom Software? A Guide to Choosing the Right Platform</h3>
           <p>Off-the-shelf platforms are fast and affordable; custom software is flexible and yours. We compare WordPress and custom software on cost, security, speed and growth to help you decide which fits you.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/wordpress-mi-ozel-yazilim-mi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="yerel-seo-google-isletme-profili" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/wordpress-mi-ozel-yazilim-mi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="yerel-seo-google-isletme-profili" data-kat="SEO"><time class="bl-date" datetime="2026-10-29"><b>29</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">8f0b6dd</span><b>SEO</b><span>·</span>8 min read</div>
           <h3 class="h3">Local SEO and Google Business Profile: A Guide to Standing Out on Maps</h3>
           <p>Why does your competitor show up in “near me” searches and you don’t? How to become visible on maps with Google Business Profile, reviews, NAP consistency and local pages.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/yerel-seo-google-isletme-profili.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kobiler-icin-yapay-zeka" data-kat="Yapay Zekâ"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/yerel-seo-google-isletme-profili.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kobiler-icin-yapay-zeka" data-kat="Yapay Zekâ"><time class="bl-date" datetime="2026-10-23"><b>23</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">5179c62</span><b>AI</b><span>·</span>8 min read</div>
           <h3 class="h3">AI for SMEs: 10 Practical Use Cases and a Roadmap</h3>
           <p>AI is no longer just for big corporations. We have compiled 10 concrete areas SMEs can use today, current adoption data from Türkiye, KVKK risks and a plan for starting with small steps.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/kobiler-icin-yapay-zeka.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="site-hizi-core-web-vitals" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/kobiler-icin-yapay-zeka.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="site-hizi-core-web-vitals" data-kat="SEO"><time class="bl-date" datetime="2026-10-16"><b>16</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">c88aa60</span><b>SEO</b><span>·</span>10 min read</div>
           <h3 class="h3">Core Web Vitals and Site Speed: A Guide to LCP, INP and CLS (2026)</h3>
           <p>What do LCP, INP and CLS mean, what are good thresholds, and how do you measure and improve them? We explain Core Web Vitals in plain language to help you speed up your site.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/site-hizi-core-web-vitals.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kvkk-uyumlu-web-sitesi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/site-hizi-core-web-vitals.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="kvkk-uyumlu-web-sitesi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-09"><b>9</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">6050e47</span><b>Security</b><span>·</span>9 min read</div>
           <h3 class="h3">KVKK-Compliant Websites: Privacy Notice, Cookies and Explicit Consent</h3>
           <p>From contact forms to cookie banners, from Google Analytics to VERBİS: the steps to make a website compliant with KVKK, explained in light of the Authority’s 2025 cookie guidelines.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/kvkk-uyumlu-web-sitesi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="native-mi-cross-platform-mu" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/kvkk-uyumlu-web-sitesi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="native-mi-cross-platform-mu" data-kat="Mobil Uygulama"><time class="bl-date" datetime="2026-10-02"><b>2</b><span>Eki 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">88c7181</span><b>Mobile Apps</b><span>·</span>8 min read</div>
           <h3 class="h3">Native or Cross-Platform? Flutter vs React Native Compared</h3>
           <p>Two separate apps in Swift and Kotlin, or a single codebase with Flutter or React Native? A comparison to help you make the right call on performance, cost, team and maintenance.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/native-mi-cross-platform-mu.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="ozel-yazilim-gelistirme" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/native-mi-cross-platform-mu.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="ozel-yazilim-gelistirme" data-kat="Yazılım"><time class="bl-date" datetime="2026-09-25"><b>25</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">d457165</span><b>Software</b><span>·</span>8 min read</div>
           <h3 class="h3">Custom Software Development: When Do You Need It and How Does It Work?</h3>
           <p>Are off-the-shelf programs no longer enough? We explain when custom software makes sense, the step-by-step process, what drives the cost and what every contract must include.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/ozel-yazilim-gelistirme.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="google-ads-mi-seo-mu" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/ozel-yazilim-gelistirme.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="google-ads-mi-seo-mu" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-09-18"><b>18</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">b85b32c</span><b>Digital Marketing</b><span>·</span>8 min read</div>
           <h3 class="h3">Google Ads or SEO? Where Should You Invest Your Budget (2026)</h3>
           <p>Ads bring traffic instantly but stop when the budget runs out; SEO starts slowly but compounds. We compare which makes sense, when and in what proportion for your business.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/google-ads-mi-seo-mu.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="donusum-odakli-web-tasarim" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/google-ads-mi-seo-mu.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="donusum-odakli-web-tasarim" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-09-11"><b>11</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">f017d9e</span><b>Web Design</b><span>·</span>10 min read</div>
           <h3 class="h3">Conversion-Focused Web Design: Principles That Turn Visitors into Customers</h3>
           <p>Not every good-looking site sells. We explain the core principles of conversion-focused web design with practical tips on the first screen, CTAs, forms, trust, speed and measurement.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/donusum-odakli-web-tasarim.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="teknik-seo-kontrol-listesi" data-kat="SEO"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/donusum-odakli-web-tasarim.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="teknik-seo-kontrol-listesi" data-kat="SEO"><time class="bl-date" datetime="2026-09-04"><b>4</b><span>Eyl 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1e8c5de</span><b>SEO</b><span>·</span>8 min read</div>
           <h3 class="h3">Technical SEO Checklist 2026: 30 Points to Audit Your Website</h3>
           <p>If your content is good but Google can’t see your pages, the problem is most likely technical. A point-by-point audit list for crawling, indexing, speed, structured data and AI crawlers.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/teknik-seo-kontrol-listesi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="alan-adi-ve-hosting-secimi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/teknik-seo-kontrol-listesi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="alan-adi-ve-hosting-secimi" data-kat="Web Tasarım"><time class="bl-date" datetime="2026-08-27"><b>27</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">dc66376</span><b>Web Design</b><span>·</span>9 min read</div>
           <h3 class="h3">Choosing a Domain and Hosting: A Guide to .com.tr, TRABİS and Servers</h3>
           <p>.com or .com.tr, what is TRABİS, whose name should the domain be registered in, and which hosting type suits you? A practical guide to laying the right foundation for your website.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/alan-adi-ve-hosting-secimi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-guvenligi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/alan-adi-ve-hosting-secimi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="web-sitesi-guvenligi" data-kat="Güvenlik"><time class="bl-date" datetime="2026-08-20"><b>20</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">4da070c</span><b>Security</b><span>·</span>10 min read</div>
           <h3 class="h3">Website Security and SSL: A 2026 Guide for SMEs</h3>
           <p>Is an SSL certificate enough? Practical ways to protect your website with updates, strong access control, backups, a firewall and the OWASP Top 10, plus shrinking SSL lifetimes.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-guvenligi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="landing-page-rehberi" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/web-sitesi-guvenligi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="landing-page-rehberi" data-kat="Dijital Pazarlama"><time class="bl-date" datetime="2026-08-12"><b>12</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">64bcd0f</span><b>Digital Marketing</b><span>·</span>10 min read</div>
           <h3 class="h3">What Is a Landing Page and How Do You Build One? A Step-by-Step Guide</h3>
           <p>Paying for ads and sending visitors to your homepage wastes your budget. We explain what a landing page is, its types, its key components and how to build one step by step.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/landing-page-rehberi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="masaustu-mu-web-uygulamasi-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/landing-page-rehberi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="masaustu-mu-web-uygulamasi-mi" data-kat="Yazılım"><time class="bl-date" datetime="2026-08-05"><b>5</b><span>Ağu 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">2730961</span><b>Software</b><span>·</span>8 min read</div>
           <h3 class="h3">Desktop App or Web App? A Guide to Making the Right Choice</h3>
           <p>An installed Windows program or a web app that opens in the browser? We compare the two approaches on offline use, hardware access, security, cost and updates.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/masaustu-mu-web-uygulamasi-mi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="apartman-yonetim-yazilimi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/masaustu-mu-web-uygulamasi-mi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="apartman-yonetim-yazilimi" data-kat="Yazılım"><time class="bl-date" datetime="2026-07-28"><b>28</b><span>Tem 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">f29ec96</span><b>Software</b><span>·</span>8 min read</div>
           <h3 class="h3">9 Things to Consider When Choosing Apartment Management Software</h3>
           <p>From dues tracking to KVKK, online payments to reporting: we have impartially compiled the criteria for choosing apartment and residential complex management software, compliance with the Condominium Law and a checklist.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/apartman-yonetim-yazilimi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="restoran-adisyon-sistemi" data-kat="Yazılım"><time class="bl-date" datetime="2026-10-31"><b>31</b><span>Oct 2026</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/apartman-yonetim-yazilimi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="restoran-adisyon-sistemi" data-kat="Yazılım"><time class="bl-date" datetime="2026-07-18"><b>18</b><span>Tem 2026</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">1188e94</span><b>Software</b><span>·</span>8 min read</div>
           <h3 class="h3">Choosing a Restaurant POS System: A Guide to POS and Ordering Software</h3>
           <p>From waiter screens to kitchen displays, cash register integration to e-Adisyon, multi-branch reporting to the cover charge ban: an impartial guide to what to look for in a restaurant ordering and POS system.</p><span class="bl-more">Read more →</span>
         </div>
-        <div class="bl-thumb"><img src="../assets/img/blog/restoran-adisyon-sistemi.svg" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="blog-inside" data-kat="Haber"><time class="bl-date" datetime="2025-08-24"><b>24</b><span>Aug 2025</span></time>
+        <div class="bl-thumb"><img src="../assets/img/blog/restoran-adisyon-sistemi.webp" alt="" loading="lazy"></div></a><a class="bl-row reveal" href="blog-inside" data-kat="Haber"><time class="bl-date" datetime="2025-08-24"><b>24</b><span>Aug 2025</span></time>
         <div class="bl-node" aria-hidden="true"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></div>
         <div class="bl-body">
           <div class="bl-meta"><span class="bl-h">3a774ca</span><b>News</b><span>·</span>2 min read</div>
@@ -371,7 +371,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="./" aria-label="cyftech home page" translate="no"><span class="logo-word">cyf<span>tech</span></span></a>
+        <a class="logo" href="./" aria-label="CYFTECH ana sayfa" translate="no"><span class="logo-word">CYF<span>TECH</span></span></a>
         <p>Your trusted partner in digital. Web design, software development and digital solutions.</p>
       </div>
       <div>
@@ -384,7 +384,7 @@
       </div>
       <div>
         <h2>CONTACT</h2>
-        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://maps.app.goo.gl/161gqpBeCkMonnv89" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Şehzadeler / Manisa</a></li></ul>
+        <ul><li><a href="tel:+905437911061"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0543 791 10 61</a></li><li><a href="mailto:info@cyftech.com.tr"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@cyftech.com.tr</a></li><li><a href="https://wa.me/905437911061" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 8.5z"/></svg>WhatsApp</a></li><li><a href="https://www.google.com/maps/search/?api=1&query=H%C3%BCrriyet+Mahallesi+Sevda+Sokak+No:23+Kat:4+Daire:8,+Kartal,+%C4%B0stanbul" target="_blank" rel="noopener"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Kartal / İstanbul</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
